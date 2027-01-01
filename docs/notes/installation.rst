@@ -24,7 +24,6 @@ The extras can include:
   - ``dependency_parsing`` — dependency parsing support
   - ``el`` — entity linking support
   - ``esupar`` — ESuPAR parser support
-  - ``generate`` — support for text generation
   - ``icu`` — support for ICU (International Components for Unicode) used in transliteration and tokenization
   - ``ipa`` — support for IPA (International Phonetic Alphabet) in transliteration
   - ``lekcut`` — LEKCut ONNX tokenizer support
@@ -33,10 +32,10 @@ The extras can include:
   - ``nlpo3`` — nlpo3 Thai word tokenization support
   - ``onnx`` - ONNX model support
   - ``oskut`` — OSKUT support (via LEKCut ONNX)
+  - ``phayathaibert_onnx`` — PhayaThaiBERT part-of-speech tagger with ONNX Runtime
   - ``sefr_cut`` — SEFR CUT Thai word tokenization support (via LEKCut ONNX)
   - ``spacy_thai`` — spaCy Thai language support
   - ``spell`` — support for more spell-checkers (phunspell & symspellpy)
-  - ``ssg`` — support for SSG syllable tokenizer
   - ``textaugment`` — text augmentation utilities
   - ``thai_nner`` — Thai named entity recognition support
   - ``thai2fit`` — Thai word vectors (thai2fit)
@@ -44,7 +43,6 @@ The extras can include:
   - ``transformers_ud`` — transformers_ud engine support
   - ``translate`` — machine translation support
   - ``wangchanberta`` — WangchanBERTa models
-  - ``wangchanglm`` — WangchangLM model support
   - ``word_approximation`` — word approximation support
   - ``wordnet`` — WordNet support
   - ``wsd`` — word-sense disambiguation support (pythainlp.wsd)

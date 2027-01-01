@@ -3,7 +3,7 @@
 ![Project Logo](https://avatars0.githubusercontent.com/u/32934255?s=200&v=4)
 
 [![pypi](https://img.shields.io/pypi/v/pythainlp.svg)](https://pypi.python.org/pypi/pythainlp)
-[![Python 3.9](https://img.shields.io/badge/python-3.9-blue.svg)](https://www.python.org/downloads/)
+[![Python 3.10](https://img.shields.io/badge/python-3.10-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3519354.svg)](https://doi.org/10.5281/zenodo.3519354)
 [![Project Status: Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
@@ -29,8 +29,8 @@ pip install pythainlp
 
 | รุ่น | รุ่นของ Python | มีอะไรเปลี่ยน | เอกสาร |
 | :-: | :-: | :-: | :-: |
-| [5.3.8](https://github.com/PyThaiNLP/pythainlp/releases) | 3.9+ | [Log](https://github.com/PyThaiNLP/pythainlp/blob/dev/CHANGELOG.md) | [pythainlp.org/docs](https://pythainlp.org/docs) |
-| [`dev`](https://github.com/PyThaiNLP/pythainlp/tree/dev) | 3.9+ | [Log](https://github.com/PyThaiNLP/pythainlp/compare/v5.3.8...HEAD) | [pythainlp.org/dev-docs](https://pythainlp.org/dev-docs/) |
+| [5.4.0](https://github.com/PyThaiNLP/pythainlp/releases) | 3.9+ | [Log](https://github.com/PyThaiNLP/pythainlp/blob/dev/CHANGELOG.md) | [pythainlp.org/docs](https://pythainlp.org/docs) |
+| [`dev`](https://github.com/PyThaiNLP/pythainlp/tree/dev) | 3.10+ | [Log](https://github.com/PyThaiNLP/pythainlp/compare/v5.4.0...HEAD) | [pythainlp.org/dev-docs](https://pythainlp.org/dev-docs/) |
 
 ## ความสามารถ
 
@@ -72,7 +72,6 @@ pip install "pythainlp[extra1,extra2,...]"
 - `dependency_parsing` — รองรับการวิเคราะห์โครงสร้างประโยค
 - `el` — รองรับการเชื่อมโยงเอนทิตี
 - `esupar` — รองรับ ESuPAR parser
-- `generate` — รองรับการสร้างข้อความ
 - `icu` — รองรับ ICU (International Components for Unicode) ใช้ในการถอดอักษรและการตัดคำ
 - `ipa` — รองรับ IPA (International Phonetic Alphabet) ในการถอดอักษร
 - `ml` — รองรับโมเดล ULMFiT ที่ใช้ในการจำแนกประเภท
@@ -83,7 +82,6 @@ pip install "pythainlp[extra1,extra2,...]"
 - `sefr_cut` — รองรับการตัดคำภาษาไทยด้วย SEFR CUT
 - `spacy_thai` — รองรับภาษาไทยใน spaCy
 - `spell` — รองรับตัวตรวจการสะกดเพิ่มเติม (phunspell & symspellpy)
-- `ssg` — รองรับตัวตัดพยางค์ SSG
 - `textaugment` — เครื่องมือเสริมข้อความ
 - `thai_nner` — รองรับการจดจำเอนทิตีชื่อภาษาไทย
 - `thai2fit` — เวกเตอร์คำภาษาไทย (thai2fit)
@@ -91,7 +89,6 @@ pip install "pythainlp[extra1,extra2,...]"
 - `transformers_ud` — รองรับ Universal Dependencies ด้วย transformers
 - `translate` — รองรับการแปลภาษาด้วยแมชชีน
 - `wangchanberta` — โมเดล WangchanBERTa
-- `wangchanglm` — รองรับโมเดล WangchanGLM
 - `word_approximation` — รองรับการประมาณคำ
 - `wordnet` — รองรับ WordNet
 - `wsd` — รองรับการแก้ความกำกวมของความหมายคำ (pythainlp.wsd)
@@ -137,6 +134,7 @@ PyThaiNLP ดาวน์โหลดข้อมูล (ดูแค็ตต�
 
 ```python
 import pythainlp
+
 print(pythainlp.is_offline_mode())  # True ถ้า PYTHAINLP_OFFLINE=1
 ```
 
@@ -154,6 +152,7 @@ print(pythainlp.is_offline_mode())  # True ถ้า PYTHAINLP_OFFLINE=1
 
 ```python
 import pythainlp
+
 print(pythainlp.is_read_only_mode())  # True ถ้า PYTHAINLP_READ_ONLY=1
 ```
 
